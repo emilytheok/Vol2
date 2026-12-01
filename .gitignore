@@ -1,0 +1,14 @@
+# Input data (see data/README.md)
+data/*
+!data/README.md
+
+# Generated dataset
+output/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store
