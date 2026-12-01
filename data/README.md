@@ -20,7 +20,7 @@ are distributed with the repository.
 | `pwt110.xlsx` | Penn World Table 11.0 (`cn`, `pl_n`) | 01, 02 | [doi:10.34894/FABVLR](https://doi.org/10.34894/FABVLR) |
 | `wealth_account_national_GDP.xls` | World Bank GDP, current US$ (`NY.GDP.MKTP.CD`), with the "Metadata - Countries" sheet | 01 | [World Bank](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) (Excel download) |
 | `Subnational_GDP.xlsx` | Sub-national GDP (sheet `GDP`) | 02 | COMPASS, [doi:10.5281/zenodo.17572467](https://doi.org/10.5281/zenodo.17572467) |
-| `National_exposure_all.xlsx` | Country lookup (sheet `Regions`): ISO codes, names, World Bank income group (FY2025), UN subregion | 01, 02 | [source] |
+| `National_exposure_all.xlsx` | Country lookup (sheet `Regions`): ISO codes, names, World Bank income group (FY2025), UN subregion | 01, 02 | COMPASS (Paprotny, 2025), [doi:10.5281/zenodo.17572467](https://doi.org/10.5281/zenodo.17572467), file `National_data/National_exposure_all.xlsx` |
 
 ## Boundaries (`Admin/`)
 
