@@ -58,15 +58,6 @@ The normalised product does not depend on the national totals, so it can be resc
 other national asset values. It also covers territories for which no national total is
 available.
 
-A file loads directly in [CLIMADA](https://github.com/CLIMADA-project/climada_python):
-
-```python
-import pandas as pd
-from climada.entity import Exposures
-
-exp = Exposures(pd.read_csv("Vol2_asset_30arcsec_CHE.csv"))
-```
-
 ## Citation
 
 If you use this code or the dataset, please cite the paper: [citation].
