@@ -40,7 +40,7 @@ The two notebooks are independent and can be run in either order. Figures are wr
    jupyter lab
    ```
 
-   `01_build_vol2.ipynb` takes about 5 minutes and `02_validation.ipynb` about 5 minutes on a
+   `01_build_vol2.ipynb` takes about 5 minutes and `02_validation.ipynb` about 15 minutes on a
    laptop. The dataset written by `01_build_vol2.ipynb` is about 4 GB (1.7 GB asset values, 2.2 GB normalised).
 
 ## Dataset
