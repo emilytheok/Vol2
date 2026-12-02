@@ -11,7 +11,7 @@ are distributed with the repository.
 | `GHS_BUILT_S_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif` | GHS built-up surface, 2020, 30 arcsec (WGS84) | 02 | [GHSL](https://human-settlement.emergency.copernicus.eu/download.php) |
 | `GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_4326_3ss_V1_0.tif` | GHS average net building height, 2018, 3 arcsec (WGS84) | 02 | [GHSL](https://human-settlement.emergency.copernicus.eu/download.php?ds=builtH) |
 | `VNL_v21_npp_2020_global_vcmslcfg_c202205302300.average_masked.dat.tif` | VIIRS nighttime lights v2.1, 2020 annual average (masked) | 02 | [Earth Observation Group](https://eogdata.mines.edu/products/vnl/) |
-| `gpw_v4_population_count_rev11_2020_30_sec.tif` | GPW v4.11 population count, 2020, 30 arcsec | 01, 02 | [NASA SEDAC / Earthdata](https://search.earthdata.nasa.gov/search/granules?p=C3540918004-ESDIS) |
+| `gpw_v4_population_count_rev11_2020_30_sec.tif` | GPW v4.11 population count, 2020, 30 arcsec | 02 | [NASA SEDAC / Earthdata](https://search.earthdata.nasa.gov/search/granules?p=C3540918004-ESDIS) |
 
 ## Tables
 
