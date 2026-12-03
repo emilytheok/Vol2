@@ -1,7 +1,7 @@
 # Vol²: a global high-resolution economic asset exposure dataset
 
 Code for the paper *Vol²: A global high-resolution economic asset exposure dataset*
-(Theokritoff & Toumi, in preparation).
+(Theokritoff & Toumi, in review).
 
 Vol² is a global dataset of physical asset exposure for 2020 at 30 arcsec resolution (~1 km).
 National capital stock from the Penn World Table 11.0 is distributed within each country in
@@ -60,7 +60,12 @@ available.
 
 ## Citation
 
-If you use this code or the dataset, please cite the paper: [citation].
+If you use this code or the dataset, please cite the paper and the dataset:
+
+- Theokritoff, E. and Toumi, R.: Vol²: A global high-resolution economic asset exposure
+  dataset, in review, 2026.
+- Theokritoff, E. and Toumi, R.: Vol²: a global high-resolution economic asset exposure
+  dataset for 2020, Zenodo [data set], https://doi.org/10.5281/zenodo.24720690, 2026.
 
 ## Licence
 
