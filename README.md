@@ -45,7 +45,7 @@ The two notebooks are independent and can be run in either order. Figures are wr
 
 ## Dataset
 
-The 2020 dataset is archived at [data DOI]. It comes in two products, both with one CSV per
+The 2020 dataset is archived on Zenodo at [doi:10.5281/zenodo.24720690](https://doi.org/10.5281/zenodo.24720690). It comes in two products, both with one CSV per
 country and the columns `value`, `latitude`, `longitude` (cell centres) and `region_id`
 (ISO 3166-1 numeric):
 
